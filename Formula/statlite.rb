@@ -5,25 +5,25 @@ class Statlite < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/PVRLabs/statlite/releases/download/v0.8.0/statlite_0.8.0_darwin_arm64.tar.gz"
-      sha256 "6a837c3181abe963545bea11e1cc43cc17650968898e3537b76384ac29c59fe0"
+      url "https://github.com/PVRLabs/statlite/releases/download/v0.9.0/statlite_0.9.0_darwin_arm64.tar.gz"
+      sha256 "ea68d42994f9acf975df1dc4dc594bd72c00168a13965f0baf930e307f67b3c8"
     end
 
     on_intel do
-      url "https://github.com/PVRLabs/statlite/releases/download/v0.8.0/statlite_0.8.0_darwin_amd64.tar.gz"
-      sha256 "167e205b63cf19a60b52c95114010d6d5ac9c74aba5bd3e317dc8ad53b3a1bbf"
+      url "https://github.com/PVRLabs/statlite/releases/download/v0.9.0/statlite_0.9.0_darwin_amd64.tar.gz"
+      sha256 "371d716817463a2c8a59c54f0392efb3f854ee1a9a60103668206757a6523022"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/PVRLabs/statlite/releases/download/v0.8.0/statlite_0.8.0_linux_arm64.tar.gz"
-      sha256 "975e9422a80a2ca12093a0e1856a977364a195afd4f36bc0381e5761ca1dfa30"
+      url "https://github.com/PVRLabs/statlite/releases/download/v0.9.0/statlite_0.9.0_linux_arm64.tar.gz"
+      sha256 "9d8bb319a3807d114a34c42a62320856d66facde432834e4ac06734495106bb9"
     end
 
     on_intel do
-      url "https://github.com/PVRLabs/statlite/releases/download/v0.8.0/statlite_0.8.0_linux_amd64.tar.gz"
-      sha256 "2f8c197865f3289b234b0c455ec504b88c38afce0b6de9473846d0a1e8dd03df"
+      url "https://github.com/PVRLabs/statlite/releases/download/v0.9.0/statlite_0.9.0_linux_amd64.tar.gz"
+      sha256 "03dea3c84ed09e0eeebc1255cd9e9c2e0895a385555c7ec72c6db2fa0fbc6e65"
     end
   end
 
