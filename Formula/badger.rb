@@ -1,30 +1,30 @@
 class Badger < Formula
   desc "Local context bridge for bringing codebase context to an AI chat"
   homepage "https://github.com/PVRLabs/aibadger"
-  version "0.9.2"
+  version "0.9.3"
   license "MIT"
 
   on_macos do
     on_arm do
       url "https://github.com/PVRLabs/aibadger/releases/download/v#{version}/badger_#{version}_darwin_arm64.tar.gz"
-      sha256 "455426ee15b7632fa7c5e318d8352cc7922352db4a8dd8acdcc0e2ec5b51a0eb"
+      sha256 "bec2eaae8b0ad22aee850016d3751bf73e17e17f954048344059b613d4651ce2"
     end
 
     on_intel do
       url "https://github.com/PVRLabs/aibadger/releases/download/v#{version}/badger_#{version}_darwin_amd64.tar.gz"
-      sha256 "23c9f0de7f6a2c4828fb339bd12a23a49bd5bd599771e252324dad2ce05ecf22"
+      sha256 "74d5cd835c9748fe42e6714cedbc8b7c9e2d3bd61a63238055223e2da5ec90f2"
     end
   end
 
   on_linux do
     on_arm do
       url "https://github.com/PVRLabs/aibadger/releases/download/v#{version}/badger_#{version}_linux_arm64.tar.gz"
-      sha256 "a29212ce86000a55bff39ffa480038ba005e542fabb2a63592e8a4dafeea64cf"
+      sha256 "e3cd9172caa8b4ab8b070cdcafd26c25df6d61d0d75db4db1c8b09e6afabcea3"
     end
 
     on_intel do
       url "https://github.com/PVRLabs/aibadger/releases/download/v#{version}/badger_#{version}_linux_amd64.tar.gz"
-      sha256 "4785cf865f2910b8c421b8ff6975864fbf876aa45209c09f456b3e29460f1f9c"
+      sha256 "a41d5c377d59e7738bc615eacabfa030f4cf60e3c5e7fadf35b583eb17e496af"
     end
   end
 
